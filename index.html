@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Site pro meu amor</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nosso Amor 💖</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff8fc7,#ffd9ec);
+    font-family:Arial, sans-serif;
+    overflow:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:700px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    padding:30px;
+    border-radius:30px;
+    text-align:center;
+    box-shadow:0 0 25px rgba(0,0,0,0.15);
+    color:white;
+}
+
+h1{
+    font-size:2rem;
+    margin-bottom:30px;
+    text-shadow:0 2px 10px rgba(0,0,0,0.2);
+}
+
+button{
+    width:100%;
+    padding:16px;
+    margin:12px 0;
+    border:none;
+    border-radius:18px;
+    background:rgba(255,255,255,0.25);
+    backdrop-filter:blur(5px);
+    color:white;
+    font-size:1rem;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+button:hover{
+    transform:scale(1.03);
+    background:rgba(255,255,255,0.4);
+}
+
+#conteudo{
+    margin-top:20px;
+}
+
+.hidden{
+    display:none;
+}
+
+#texto{
+    font-size:1.1rem;
+    line-height:1.8;
+}
+
+.voltar{
+    margin-top:20px;
+    background:#ff4f9a;
+}
+
+img{
+    width:100%;
+    border-radius:20px;
+    margin-top:20px;
+}
+
+/* PLAYER PEQUENO */
+
+.player-musica{
+    position:fixed;
+    bottom:15px;
+    right:15px;
+    background:rgba(255,255,255,0.2);
+    backdrop-filter:blur(8px);
+    padding:8px;
+    border-radius:50px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+
+.player-musica audio{
+    width:220px;
+    height:35px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>
+        Feliz aniversário de namoro meu amor 💖
+    </h1>
+
+    <div id="menu">
+
+        <button onclick="mostrarMensagem(1)">
+            Textinho 💌
+        </button>
+
+        <button onclick="mostrarMensagem(2)">
+            Crônicas para meu amor 📖
+        </button>
+
+        <button onclick="mostrarMensagem(3)">
+            Momentos e datas 📸
+        </button>
+
+        <button onclick="mostrarMensagem(4)">
+            Sair 💌
+        </button>
+
+    </div>
+
+    <div id="conteudo" class="hidden">
+
+        <div id="texto"></div>
+
+        <button class="voltar" onclick="voltarMenu()">
+            ⬅ Voltar ao menu
+        </button>
+
+    </div>
+
+</div>
+
+<!-- PLAYER DE MÚSICA -->
+
+<div class="player-musica">
+
+<audio 
+controls 
+autoplay 
+loop
+src="https://files.catbox.moe/pa5mlo.mp3"
+style="
+width:220px;
+height:35px;
+">
+</audio>
+
+</div>
+
+<script>
+
+function mostrarMensagem(opcao){
+
+    const menu = document.getElementById("menu");
+    const conteudo = document.getElementById("conteudo");
+    const texto = document.getElementById("texto");
+
+    menu.style.display = "none";
+    conteudo.classList.remove("hidden");
+
+    if(opcao === 1){
+
+        texto.innerHTML = `
+        <h2>Meu amor 💖</h2>
+
+        <p>
+        Desde que você entrou na minha vida,
+        tudo ficou mais bonito.
+        Você é meu lugar favorito no mundo.
+        </p>
+        `;
+
+    }
+
+    else if(opcao === 2){
+
+        texto.innerHTML = `
+        <h2>Nossa história 📖</h2>
+
+        <p>
+        Cada conversa nossa virou lembrança,
+        cada risada virou saudade boa,
+        e cada momento com você virou parte de mim.
+        </p>
+        `;
+
+    }
+
+    else if(opcao === 3){
+
+        texto.innerHTML = `
+        <h2>Nossos momentos 📸</h2>
+
+        <p>
+        Nosso amor é cheio de momentos especiais
+        que eu vou guardar pra sempre no coração.
+        </p>
+
+        <img src="https://i.imgur.com/8Km9tLL.jpg">
+        `;
+
+    }
+
+    else if(opcao === 4){
+
+        texto.innerHTML = `
+        <h2>Eu te amo 💖</h2>
+
+        <p>
+        Obrigado por existir e por fazer meus dias mais felizes.
+        </p>
+        `;
+
+    }
+
+}
+
+function voltarMenu(){
+
+    document.getElementById("menu").style.display = "block";
+    document.getElementById("conteudo").classList.add("hidden");
+
+}
+
+</script>
+
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
